@@ -35,4 +35,4 @@ bash render.sh
 
 ## 署名与许可
 
-鱼蛋模型、炉火、水晶球和手套来自本仓库的[《炉火之夜》](../fireside/)。摇晃、晕眩、飞雪和贺卡由 Claude（Opus 5.6）编写。代码和动画沿用仓库的 [MIT 许可](../LICENSE)。
+**shuang081225** 创作鱼蛋宇宙并提出制作动图。**ChatGPT（OpenAI）** 编写了[《炉火之夜》](../fireside/)的鱼蛋模型、炉火、水晶球和手套，本作沿用。**Claude（Anthropic）** 编写摇晃、晕眩、飞雪和贺卡。代码和动画沿用仓库的 [MIT 许可](../LICENSE)。
