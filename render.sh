@@ -40,8 +40,21 @@ settled() {
     -t 11.2 -c:v libx264 -threads 6 -preset veryfast -crf 15 -pix_fmt yuv420p \
     -c:a aac -b:a 160k -movflags +faststart "$out/settled.mp4"
 }
+douli() {
+  convert "$root/assets/douli.png" -depth 8 rgba:hat.src
+  node breathe.js > hats.rgba
+  node hills.js > hills.rgb
+  ffmpeg -v error -y -f rawvideo -s 816x864 -pix_fmt rgba -r 30 -i hats.rgba \
+    -filter_complex 'fps=20,scale=340:360:flags=area,split[a][b];[a]palettegen=max_colors=96[p];[b][p]paletteuse=dither=none' \
+    -loop 0 "$out/douli.gif"
+  ffmpeg -v error -y -f rawvideo -pix_fmt rgb24 -s 136x144 -r 30 -i hills.rgb \
+    -f rawvideo -s 816x864 -pix_fmt rgba -r 30 -i hats.rgba \
+    -filter_complex '[0:v]scale=816:864:flags=neighbor,format=rgba[bg];[bg][1:v]overlay=format=rgb,format=yuv420p' \
+    -c:v libx264 -crf 14 -threads 4 -movflags +faststart three.mp4
+  ffmpeg -v error -y -stream_loop 2 -i three.mp4 -c copy -movflags +faststart "$out/douli.mp4"
+}
 case "${1:-all}" in
-  all) idle; fan; meal; snow; settled ;;
-  idle|fan|meal|snow|settled) "$1" ;;
-  *) echo "Usage: bash render.sh [all|idle|fan|meal|snow|settled]" >&2; exit 2 ;;
+  all) idle; fan; meal; snow; settled; douli ;;
+  idle|fan|meal|snow|settled|douli) "$1" ;;
+  *) echo "Usage: bash render.sh [all|idle|fan|meal|snow|settled|douli]" >&2; exit 2 ;;
 esac
