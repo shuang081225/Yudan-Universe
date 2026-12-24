@@ -2,6 +2,22 @@
 
 一只把锅戴在头上的蓝白小鲸鱼。摘下锅，今天的饭就有着落了吗？
 
+## 鱼蛋与海星爵士 · 两清了
+
+鱼蛋捧着空碗，想讨条鱼。爵士从马甲里掏出了一张催租单。
+
+[![雪夜街头，鱼蛋和海星爵士隔着催租单对视](preview/settled.png)](video/settled.mp4)
+
+[下载原版 MP4](https://raw.githubusercontent.com/shuang081225/Yudan-Universe/main/video/settled.mp4) · [动画源码](src/settled.js) · 1080p · 25 帧/秒 · 11.2 秒
+
+在项目根目录运行 `bash render.sh settled` 即可生成 `out/settled.mp4`。安装步骤见下方。此短片只需 Node.js、ImageMagick 和支持 libx264、AAC 的 FFmpeg。请预留约 500 MB 临时空间。
+
+- 调整眼神与眨眼时机，查看 `src/settled.js` 中的 `eyes` 函数和 `frame` 里的关键帧。
+- 更换角色时，请同步调整 `assets/duo.png` 上的部件分区和锚点。原画尺寸为 920 × 610。
+- 催租单和结尾气泡使用 `assets/rent.png` 与 `assets/paid.png`，替换时保留 120 × 36 的灰度图尺寸。街景和风声与《鱼姬的雪夜》共用。
+
+## 其他作品
+
 ![《鱼姬的雪夜》中，鱼蛋捧着一只带裂纹的旧碗](preview/snow.png)
 
 | 呼吸待机 | 给口饭吃吧 | 饭饭！ |
@@ -26,11 +42,12 @@ bash render.sh
 | `bash render.sh meal` | meal.mp4 · 11 秒 | src/film.js 的摘锅、弹跳和表情关键帧 |
 | `bash render.sh fan` | fan.gif · 2.4 秒 | src/meme.js 的三拍节奏和 src/words.sh 的文字 |
 | `bash render.sh snow` | snow.mp4 · 10 秒 | src/actor.js 的动作、src/scene.js 的镜头与飘雪、src/words.ass 的字幕 |
+| `bash render.sh settled` | settled.mp4 · 11.2 秒 | src/settled.js 的眼神、抛锅、换帽和镜头切换 |
 
 角色动画用 JavaScript 逐帧绘制。各短片的角色脚本彼此独立，可以单独改动。预览栏的讨饭动图是视频的缩小版。
 
 ## 许可与素材
 
-本项目代码、鱼蛋角色原创美术和本项目有权授权的随附素材均按 [MIT 许可证](LICENSE) 发布。使用或分发时请保留版权和许可声明。
+本项目代码、《两清了》成片、鱼蛋与海星爵士的原创美术和本项目有权授权的随附素材均按 [MIT 许可证](LICENSE) 发布。使用或分发时请保留版权和许可声明。
 
-鱼蛋造型基于作者提供的正面图。雪夜街景和风声由生成式工具辅助制作。外部工具和字体未随项目分发，各自适用原有许可。
+鱼蛋造型基于作者提供的正面图。鱼蛋与海星爵士的同框图、雪夜街景和风声由生成式工具辅助制作。外部工具和字体未随项目分发，各自适用原有许可。

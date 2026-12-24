@@ -27,8 +27,21 @@ snow() {
   node actor.js > actor.rgb
 node scene.js | ffmpeg -v error -y -f rawvideo -s 640x360 -r 25 -pix_fmt rgb24 -i - -i "$root/assets/wind.wav" -vf "scale=1280:720:flags=neighbor,ass=words.ass,fade=in:d=0.45,fade=out:st=9.35:d=0.65" -af "volume=28dB,afade=in:d=0.55,afade=out:st=9:d=1" -c:v libx264 -preset veryfast -crf 15 -threads 5 -pix_fmt yuv420p -c:a aac -b:a 160k -movflags +faststart "$out/snow.mp4"
 }
+settled() {
+  convert "$root/assets/street.png" -depth 8 rgb:street.rgb
+  convert "$root/assets/duo.png" -depth 8 rgba:twins
+  for label in rent paid; do
+    convert "$root/assets/$label.png" -depth 8 gray:"$label.raw"
+  done
+  node settled.js > dark.rgb
+  ffmpeg -v error -y -f rawvideo -s 960x540 -r 25 -pix_fmt rgb24 -i dark.rgb -i "$root/assets/wind.wav" \
+    -vf 'scale=1920:1080:flags=neighbor,fade=in:d=0.25,fade=out:st=10.87:d=0.33' \
+    -af 'volume=27dB,atempo=0.88,afade=in:d=0.5,afade=out:st=10.55:d=0.65' \
+    -t 11.2 -c:v libx264 -threads 6 -preset veryfast -crf 15 -pix_fmt yuv420p \
+    -c:a aac -b:a 160k -movflags +faststart "$out/settled.mp4"
+}
 case "${1:-all}" in
-  all) idle; fan; meal; snow ;;
-  idle|fan|meal|snow) "$1" ;;
-  *) echo "Usage: bash render.sh [all|idle|fan|meal|snow]" >&2; exit 2 ;;
+  all) idle; fan; meal; snow; settled ;;
+  idle|fan|meal|snow|settled) "$1" ;;
+  *) echo "Usage: bash render.sh [all|idle|fan|meal|snow|settled]" >&2; exit 2 ;;
 esac
