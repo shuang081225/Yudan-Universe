@@ -2,6 +2,14 @@
 
 一只把锅戴在头上的蓝白小鲸鱼。摘下锅，今天的饭就有着落了吗？
 
+## 斗笠鱼蛋 · 像素三视图
+
+[![斗笠鱼蛋的正面、左侧面与背面](turnaround/preview.png)](turnaround/)
+
+[透明拼图](turnaround/sheet.png) · [正面](turnaround/front.png) · [左侧面](turnaround/left.png) · [背面](turnaround/back.png) · [像素源文件与导出说明](turnaround/)
+
+每个角度 96 × 112 像素，脚底对齐。像素素材和脚本沿用仓库的 MIT 许可。
+
 ## 炉火之夜 · 圣诞水晶球
 
 红手套捧起水晶球，轻轻摇了两下。鱼蛋转了一圈，炉火映在玻璃上，雪慢慢落了下来。
