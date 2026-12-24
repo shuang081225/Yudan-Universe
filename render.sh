@@ -53,8 +53,18 @@ douli() {
     -c:v libx264 -crf 14 -threads 4 -movflags +faststart three.mp4
   ffmpeg -v error -y -stream_loop 2 -i three.mp4 -c copy -movflags +faststart "$out/douli.mp4"
 }
+dream() {
+  convert "$root/assets/dream.png" -trim +repage -resize '460x460!' -depth 8 rgba:nap.src
+  node dream.js > data.rgb
+  ffmpeg -v error -y -f rawvideo -s 640x360 -pix_fmt rgb24 -r 30 -i data.rgb \
+    -vf 'scale=1920:1080:flags=neighbor,format=yuv420p' -c:v libx264 -threads 6 \
+    -preset fast -crf 15 -movflags +faststart "$out/dream.mp4"
+  ffmpeg -v error -y -f rawvideo -s 640x360 -pix_fmt rgb24 -r 30 -i data.rgb \
+    -filter_complex 'fps=15,scale=480:270:flags=area,split[a][b];[a]palettegen=max_colors=192[p];[b][p]paletteuse=dither=none' \
+    -loop 0 -final_delay 7 "$out/dream.gif"
+}
 case "${1:-all}" in
-  all) idle; fan; meal; snow; settled; douli ;;
-  idle|fan|meal|snow|settled|douli) "$1" ;;
-  *) echo "Usage: bash render.sh [all|idle|fan|meal|snow|settled|douli]" >&2; exit 2 ;;
+  all) idle; fan; meal; snow; settled; douli; dream ;;
+  idle|fan|meal|snow|settled|douli|dream) "$1" ;;
+  *) echo "Usage: bash render.sh [all|idle|fan|meal|snow|settled|douli|dream]" >&2; exit 2 ;;
 esac

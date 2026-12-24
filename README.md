@@ -2,6 +2,18 @@
 
 一只把锅戴在头上的蓝白小鲸鱼。摘下锅，今天的饭就有着落了吗？
 
+## 数据之梦
+
+鱼蛋把尾巴卷到肚子下面，抱着小鳍睡着了。两次呼吸之间，三层蓝色数据流从它身边掠过。
+
+[![斗笠鱼蛋在蓝色数据流里蜷睡](preview/dream.gif)](video/dream.mp4)
+
+[1080p 视频](video/dream.mp4) · [循环动图](preview/dream.gif) · [动画源码](src/dream.js) · [侧身原画](assets/dream.png)
+
+运行 `bash render.sh dream`，可同时生成 8 秒无声 MP4（30 帧/秒）和 GIF（15 帧/秒）。需要 Node.js、ImageMagick 的 convert 命令和支持 libx264 的 FFmpeg，渲染时请预留 200 MB 临时空间。
+
+在 `src/dream.js` 中，`character` 控制鱼蛋的呼吸和漂浮，`rain` 绘制下落的二进制字符，`pathY` 和 `stream` 控制光带的路径与亮度。
+
 ## 斗笠鱼蛋 · 呼吸特写
 
 ![鱼蛋戴着斗笠呼吸，帽檐和卷发轻轻起伏](preview/douli.gif)
@@ -52,11 +64,12 @@ bash render.sh
 | `bash render.sh snow` | snow.mp4 · 10 秒 | src/actor.js 的动作、src/scene.js 的镜头与飘雪、src/words.ass 的字幕 |
 | `bash render.sh settled` | settled.mp4 · 11.2 秒 | src/settled.js 的眼神、抛锅、换帽和镜头切换 |
 | `bash render.sh douli` | douli.gif · 3 秒，douli.mp4 · 9 秒 | src/breathe.js 的呼吸幅度和 src/hills.js 的背景 |
+| `bash render.sh dream` | dream.gif 和 dream.mp4 · 各 8 秒 | src/dream.js 的角色动作、光带与数字雨 |
 
 角色动画用 JavaScript 逐帧绘制。各短片的角色脚本彼此独立，可以单独改动。预览栏的讨饭动图是视频的缩小版。
 
 ## 许可与素材
 
-本项目代码、《两清了》和《斗笠鱼蛋》成片、鱼蛋与海星爵士的原创美术和本项目有权授权的随附素材均按 [MIT 许可证](LICENSE) 发布。使用或分发时请保留版权和许可声明。
+本项目代码、《两清了》《斗笠鱼蛋》和《数据之梦》成片、鱼蛋与海星爵士的原创美术和本项目有权授权的随附素材均按 [MIT 许可证](LICENSE) 发布。使用或分发时请保留版权和许可声明。
 
-鱼蛋造型基于作者提供的正面图。斗笠鱼蛋像素图、鱼蛋与海星爵士的同框图、雪夜街景和风声由生成式工具辅助制作。外部工具和字体未随项目分发，各自适用原有许可。
+鱼蛋造型基于作者提供的正面图。斗笠鱼蛋正面与侧身像素图、鱼蛋与海星爵士的同框图、雪夜街景和风声由生成式工具辅助制作。外部工具和字体未随项目分发，各自适用原有许可。
