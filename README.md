@@ -2,6 +2,18 @@
 
 一只把锅戴在头上的蓝白小鲸鱼。摘下锅，今天的饭就有着落了吗？
 
+## 过站 · 深夜站台
+
+车门开了，鱼蛋没上车。红色尾灯扫过墙面，它还站在原地。
+
+[![鱼蛋戴着斗笠站在敞开的车门前](subway/preview.jpg)](subway/subway.mp4)
+
+[下载无声循环](https://raw.githubusercontent.com/shuang081225/Yudan-Universe/main/subway/subway.mp4) · [本地配乐脚本](subway/render.sh) · 1280 × 720 · 620 帧 · 25.84 秒
+
+从原版成片无损提取一个画面循环。无声视频、预览图及脚本沿用仓库的 MIT 许可。画面由生成式工具辅助制作。本目录不含原始分层工程或第三方配乐。
+
+安装 FFmpeg 和 ffprobe 后，在仓库根目录运行 `bash subway/render.sh "/path/to/music.mp3"`，用有权使用的本地音乐生成 `subway/soundtrack.mp4`。画面随音乐长度循环，已有同名文件时停止。
+
 ## 雨巷上学路 · 企鹅步
 
 鱼蛋背着书包，打着透明伞，摇摇晃晃地踩过水洼。
@@ -85,7 +97,7 @@ bash render.sh
 | `bash render.sh douli` | douli.gif · 3 秒，douli.mp4 · 9 秒 | src/breathe.js 的呼吸幅度和 src/hills.js 的背景 |
 | `bash render.sh dream` | dream.gif 和 dream.mp4 · 各 8 秒 | src/dream.js 的角色动作、光带与数字雨 |
 
-除《雨巷上学路》外，角色动画用 JavaScript 逐帧绘制。各短片的角色脚本彼此独立，可以单独改动。预览栏的讨饭动图是视频的缩小版。
+除《雨巷上学路》和《过站》外，角色动画用 JavaScript 逐帧绘制。各短片的角色脚本彼此独立，可以单独改动。预览栏的讨饭动图是视频的缩小版。
 
 ## 许可与素材
 
