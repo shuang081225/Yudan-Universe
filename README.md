@@ -2,6 +2,25 @@
 
 一只把锅戴在头上的蓝白小鲸鱼。摘下锅，今天的饭就有着落了吗？
 
+## 雨巷上学路 · 企鹅步
+
+鱼蛋背着书包，打着透明伞，摇摇晃晃地踩过水洼。
+
+[![鱼蛋撑伞走过绣球花旁的雨巷](rain/preview.png)](rain/rain.mp4)
+
+[720p 无声循环](rain/rain.mp4) · [逐帧动画源码](rain/waddle.c) · [角色原图](rain/kid.png) · [街景](rain/lane.png)
+
+这部作品独立使用 C11、ImageMagick 6 和 FFmpeg。在 Ubuntu 或 WSL 中，从仓库根目录运行
+
+```bash
+sudo apt install build-essential imagemagick ffmpeg
+bash rain/render.sh
+```
+
+输出为 `rain/rain.mp4`，16 秒、30 帧/秒。再次运行会覆盖该文件。也可运行 `bash rain/render.sh "/path/to/music.mp3"`，用自己有权使用的本地音乐生成 `rain/local.mp4`。画面循环至音乐结束。仓库不含配乐。
+
+在 `waddle.c` 中，`foot` 控制小蓝脚交替落地和水花，`umbrella` 绘制伞骨与雨珠。角色素材中的黄靴在渲染时被替换成蓝脚。更换素材请保持原图尺寸和角色位置。此目录的代码、AI 辅助生成的美术素材和无声动画沿用仓库的 MIT 许可。
+
 ## 数据之梦
 
 鱼蛋把尾巴卷到肚子下面，抱着小鳍睡着了。两次呼吸之间，三层蓝色数据流从它身边掠过。
@@ -66,7 +85,7 @@ bash render.sh
 | `bash render.sh douli` | douli.gif · 3 秒，douli.mp4 · 9 秒 | src/breathe.js 的呼吸幅度和 src/hills.js 的背景 |
 | `bash render.sh dream` | dream.gif 和 dream.mp4 · 各 8 秒 | src/dream.js 的角色动作、光带与数字雨 |
 
-角色动画用 JavaScript 逐帧绘制。各短片的角色脚本彼此独立，可以单独改动。预览栏的讨饭动图是视频的缩小版。
+除《雨巷上学路》外，角色动画用 JavaScript 逐帧绘制。各短片的角色脚本彼此独立，可以单独改动。预览栏的讨饭动图是视频的缩小版。
 
 ## 许可与素材
 
