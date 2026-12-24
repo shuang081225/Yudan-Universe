@@ -22,6 +22,14 @@
 
 12 秒，20 帧/秒。用 Python 和 C++ 生成角色与场景，用 FFmpeg 导出两种格式。代码和成片沿用仓库的 MIT 许可。
 
+## 日本散步
+
+雪夜的小商店街，鱼蛋摇摇摆摆走过拉面店。它想了一下拉面，没有进去。
+
+[![鱼蛋走过雪夜的拉面店，头上冒出一碗拉面](stroll/preview.png)](stroll/stroll.gif)
+
+[循环动图](stroll/stroll.gif) · [无声 MP4](stroll/stroll.mp4) · [动画源码与运行说明](stroll/)
+
 ## 麻糬鱼蛋
 
 拉长，压扁，松手。啵。
@@ -141,7 +149,7 @@ bash render.sh
 | `bash render.sh douli` | douli.gif · 3 秒，douli.mp4 · 9 秒 | src/breathe.js 的呼吸幅度和 src/hills.js 的背景 |
 | `bash render.sh dream` | dream.gif 和 dream.mp4 · 各 8 秒 | src/dream.js 的角色动作、光带与数字雨 |
 
-除《炉火之夜》《晕雪球》《鱼蛋复仇记》《麻糬鱼蛋》《雨巷上学路》和《过站》外，角色动画用 JavaScript 逐帧绘制。各短片的角色脚本彼此独立，可以单独改动。预览栏的讨饭动图是视频的缩小版。
+除《炉火之夜》《晕雪球》《鱼蛋复仇记》《麻糬鱼蛋》《日本散步》《雨巷上学路》和《过站》外，角色动画用 JavaScript 逐帧绘制。各短片的角色脚本彼此独立，可以单独改动。预览栏的讨饭动图是视频的缩小版。
 
 ## 许可与素材
 
