@@ -1,0 +1,6 @@
+out/
+__pycache__/
+raster.so
+.venv/
+v.png
+new.png
