@@ -2,6 +2,8 @@
 
 一只把锅戴在头上的蓝白小鲸鱼。摘下锅，今天的饭就有着落了吗？
 
+**shuang081225 × ChatGPT（OpenAI）** · 一起制作了[斗笠鱼蛋像素三视图](turnaround/)和[《炉火之夜》](fireside/)。
+
 ## 斗笠鱼蛋 · 像素三视图
 
 [![斗笠鱼蛋的正面、左侧面与背面](turnaround/preview.png)](turnaround/)
