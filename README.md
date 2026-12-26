@@ -6,12 +6,12 @@
 
 ## 代鲤
 
-| 必须严查 | 我不同意！ | 江边夜景 |
+| 必须严查 | 我不同意！ | 迈阿密夜风 |
 | :---: | :---: | :---: |
-| [![代鲤举起放大镜](daili/inspect.gif)](daili/inspect.gif) | [![代鲤表示反对](daili/disagree.gif)](daili/disagree.gif) | [![代鲤穿着花衬衫站在水边](daili/night.png)](daili/night.png) |
-| GIF · 432 × 432 · 60 帧 | GIF · 432 × 432 · 60 帧 | PNG · 720 × 540 |
+| [![代鲤举起放大镜](daili/inspect.gif)](daili/inspect.gif) | [![代鲤表示反对](daili/disagree.gif)](daili/disagree.gif) | [![代鲤穿着花衬衫站在水边](daili/night.gif)](daili/night.gif) |
+| GIF · 432 × 432 · 60 帧 | GIF · 432 × 432 · 60 帧 | GIF · 720 × 540 · 150 帧 |
 
-[代鲤原图与动图](daili/)由作者提供，原创内容沿用仓库的 [MIT 许可](LICENSE)。
+[代鲤动图](daili/)由作者提供，原创内容沿用仓库的 [MIT 许可](LICENSE)。
 
 ## 斗笠鱼蛋 · 像素三视图
 
