@@ -4,6 +4,12 @@
 
 **shuang081225 × ChatGPT（OpenAI）** · 一起制作了[斗笠鱼蛋像素三视图](turnaround/)和[《炉火之夜》](fireside/)。
 
+## 像素表情包制作工具
+
+[打开 yudan-stickers](skills/yudan-stickers/) · [查看 SKILL.md](skills/yudan-stickers/SKILL.md)
+
+用 Python 和 Pillow 在本地生成鱼蛋、代鲤的透明循环 GIF。两兄弟都有「震惊了」「自闭了」「装死」「好耶」，代鲤还有下方的「必须严查」和「我不同意」。可改字幕或导出无字版，共 20 个文件。
+
 ## 代鲤
 
 | 必须严查 | 我不同意！ | 迈阿密夜风 |
@@ -158,7 +164,7 @@ bash render.sh
 | `bash render.sh douli` | douli.gif · 3 秒，douli.mp4 · 9 秒 | src/breathe.js 的呼吸幅度和 src/hills.js 的背景 |
 | `bash render.sh dream` | dream.gif 和 dream.mp4 · 各 8 秒 | src/dream.js 的角色动作、光带与数字雨 |
 
-除代鲤系列、《炉火之夜》《晕雪球》《鱼蛋复仇记》《麻糬鱼蛋》《日本散步》《雨巷上学路》和《过站》外，角色动画用 JavaScript 逐帧绘制。各短片的角色脚本彼此独立，可以单独改动。预览栏的讨饭动图是视频的缩小版。
+除像素表情包、代鲤系列、《炉火之夜》《晕雪球》《鱼蛋复仇记》《麻糬鱼蛋》《日本散步》《雨巷上学路》和《过站》外，角色动画用 JavaScript 逐帧绘制。各短片的角色脚本彼此独立，可以单独改动。预览栏的讨饭动图是视频的缩小版。
 
 ## 许可与素材
 
