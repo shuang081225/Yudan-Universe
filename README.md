@@ -4,6 +4,15 @@
 
 **shuang081225 × ChatGPT（OpenAI）** · 一起制作了[斗笠鱼蛋像素三视图](turnaround/)和[《炉火之夜》](fireside/)。
 
+## 代鲤
+
+| 必须严查 | 我不同意！ | 江边夜景 |
+| :---: | :---: | :---: |
+| [![代鲤举起放大镜](daili/inspect.gif)](daili/inspect.gif) | [![代鲤表示反对](daili/disagree.gif)](daili/disagree.gif) | [![代鲤穿着花衬衫站在水边](daili/night.png)](daili/night.png) |
+| GIF · 432 × 432 · 60 帧 | GIF · 432 × 432 · 60 帧 | PNG · 720 × 540 |
+
+[代鲤原图与动图](daili/)由作者提供，原创内容沿用仓库的 [MIT 许可](LICENSE)。
+
 ## 斗笠鱼蛋 · 像素三视图
 
 [![斗笠鱼蛋的正面、左侧面与背面](turnaround/preview.png)](turnaround/)
@@ -149,7 +158,7 @@ bash render.sh
 | `bash render.sh douli` | douli.gif · 3 秒，douli.mp4 · 9 秒 | src/breathe.js 的呼吸幅度和 src/hills.js 的背景 |
 | `bash render.sh dream` | dream.gif 和 dream.mp4 · 各 8 秒 | src/dream.js 的角色动作、光带与数字雨 |
 
-除《炉火之夜》《晕雪球》《鱼蛋复仇记》《麻糬鱼蛋》《日本散步》《雨巷上学路》和《过站》外，角色动画用 JavaScript 逐帧绘制。各短片的角色脚本彼此独立，可以单独改动。预览栏的讨饭动图是视频的缩小版。
+除代鲤系列、《炉火之夜》《晕雪球》《鱼蛋复仇记》《麻糬鱼蛋》《日本散步》《雨巷上学路》和《过站》外，角色动画用 JavaScript 逐帧绘制。各短片的角色脚本彼此独立，可以单独改动。预览栏的讨饭动图是视频的缩小版。
 
 ## 许可与素材
 
