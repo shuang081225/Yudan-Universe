@@ -4,6 +4,7 @@
 
 - **鱼蛋（Yudan）**：蓝发、蓝鳍的蓝白角色。
 - **代鲤（Daili）**：白发、红瞳、红鱼须和红鳍，头戴不锈钢盆。 [原始造型参考图（正面与背面）](daili/reference.png)。
+- **[草原秃鹫（Vulture）](vulture/)**：鱼蛋在草原上遇到的对手，白色长颈横搭在肩头，黑翼合拢时像一面倒三角盾牌。
 
 **shuang081225 × ChatGPT（OpenAI）** · 一起制作了[斗笠鱼蛋像素三视图](turnaround/)和[《炉火之夜》](fireside/)。
 
@@ -29,6 +30,14 @@
 | GIF · 432 × 432 · 60 帧 | GIF · 432 × 432 · 60 帧 | GIF · 720 × 540 · 150 帧 |
 
 [代鲤动图](daili/)由作者提供，原创内容沿用仓库的 [MIT 许可](LICENSE)。
+
+## 草原秃鹫
+
+[<img src="vulture/portrait.png" width="320" alt="草原秃鹫昂首站在电线杆上" />](vulture/portrait.png)
+
+「就你？」它在电线杆上问鱼蛋。没过多久，它就见识了「开源精神」。
+
+[角色设定与透明 PNG](vulture/) · [收翼](vulture/perched.png) · [展翅](vulture/upstroke.png) · [下拍](vulture/downstroke.png) · [俯冲](vulture/dive.png)
 
 ## 斗笠鱼蛋 · 像素三视图
 
