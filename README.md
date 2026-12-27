@@ -5,6 +5,7 @@
 - **鱼蛋（Yudan）**：蓝发、蓝鳍的蓝白角色。
 - **代鲤（Daili）**：白发、红瞳、红鱼须和红鳍，头戴不锈钢盆。 [原始造型参考图（正面与背面）](daili/reference.png)。
 - **[草原秃鹫（Vulture）](vulture/)**：鱼蛋在草原上遇到的对手，白色长颈横搭在肩头，黑翼合拢时像一面倒三角盾牌。
+- **[哈喇蜥鱼](hala-xiyu/)**：白色女仆发箍、针尖大的黑瞳孔，还有一条藏不住的大卷尾。
 
 **shuang081225 × ChatGPT（OpenAI）** · 一起制作了[斗笠鱼蛋像素三视图](turnaround/)和[《炉火之夜》](fireside/)。
 
@@ -30,6 +31,14 @@
 | GIF · 432 × 432 · 60 帧 | GIF · 432 × 432 · 60 帧 | GIF · 720 × 540 · 150 帧 |
 
 [代鲤动图](daili/)由作者提供，原创内容沿用仓库的 [MIT 许可](LICENSE)。
+
+## 哈喇蜥鱼
+
+[<img src="hala-xiyu/poses.png" width="560" alt="哈喇蜥鱼蹲坐、踮脚、欢呼和回头的四个像素姿势" />](hala-xiyu/)
+
+它竖起一根手指，示意大家安静。可惜尾巴还在外面。
+
+[角色设定与导出脚本](hala-xiyu/) · [蹲坐](hala-xiyu/sit.png) · [嘘](hala-xiyu/sneak.png) · [好耶](hala-xiyu/jump.png) · [回眸](hala-xiyu/glance.png)
 
 ## 草原秃鹫
 
